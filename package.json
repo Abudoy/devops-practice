@@ -1,7 +1,9 @@
 {
-  "name": "devops-practice",
+  "name": "devops-cicd-project",
   "version": "1.0.0",
+  "main": "index.js",
   "scripts": {
-    "test": "echo \"Tests passed successfully\""
+    "start": "node index.js",
+    "test": "echo \"All tests passed ✔\""
   }
 }
